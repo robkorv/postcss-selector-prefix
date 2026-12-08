@@ -1,3 +1,9 @@
+## 5.0.8 - Deprecated in favour of postcss-prefix-selector
+
+- [#73](https://github.com/robkorv/postcss-selector-prefix/issues/73) This package is deprecated. Use [postcss-prefix-selector](https://github.com/RadValentin/postcss-prefix-selector) instead. The README has a migration guide with a `transform` that gives the same output.
+- [#74](https://github.com/robkorv/postcss-selector-prefix/pull/74) Bumps cross-spawn from 7.0.6 to 7.1.2.
+- Dependencies update with `npm update`.
+
 ## 5.0.7 - Fix `:root` prefixing, dependencies update
 
 - [#58](https://github.com/robkorv/postcss-selector-prefix/issues/58) `:root` is now replaced by the prefix, same as `body` and `html`, instead of becoming a never-matching `#prefix :root`.
